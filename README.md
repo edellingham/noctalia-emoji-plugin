@@ -24,6 +24,26 @@ A comprehensive emoji picker plugin for Noctalia Shell's application launcher th
 :fire            # Shows 🔥 (keywords: fire, hot, flame, burn, lit)
 ```
 
+## 🎮 Keybinding Support
+
+The plugin includes IPC support for easy keybinding integration:
+
+### Quick Setup
+```bash
+# 1. Apply IPC patch (see MANUAL_PATCH.md for details)
+sudo cp /home/ed/noctalia-emoji-plugin/IPCService-patched.qml /etc/xdg/quickshell/noctalia-shell/Services/IPCService.qml
+
+# 2. Restart Noctalia Shell
+
+# 3. Test IPC call
+quickshell -c noctalia-shell ipc call launcher emoji
+
+# 4. Add keybinding (example for Hyprland)
+# In hyprland.conf: bindsym $mod+E exec quickshell -c noctalia-shell ipc call launcher emoji
+```
+
+For detailed keybinding instructions, see [KEYBINDINGS.md](KEYBINDINGS.md).
+
 ## 🎯 Installation
 
 ### Prerequisites
